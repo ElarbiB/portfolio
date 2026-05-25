@@ -1,0 +1,244 @@
+{
+  "nav": {
+    "about": "À propos",
+    "experience": "Expérience",
+    "projects": "Projets",
+    "skills": "Compétences",
+    "certifications": "Certifications",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "name": "Elarbi Bennani",
+    "title": "Ingénieur Full-Stack & IA Appliquée",
+    "tagline": "Je conçois des solutions intelligentes qui allient robustesse backend, expérience frontend et intelligence artificielle.",
+    "cta_work": "Voir mon travail",
+    "cta_cv": "Télécharger CV"
+  },
+  "about": {
+    "title": "À propos de moi",
+    "description": "Ingénieur informatique diplômé d'EMSI Rabat (2025), spécialisé en Full-Stack et Intelligence Artificielle appliquée. Passionné par la création de solutions innovantes, j'ai eu l'opportunité de travailler sur des projets variés : plateformes web utilisées par des milliers d'employés, systèmes de prédiction IA, chatbots intelligents et outils d'analyse vidéo basés sur le deep learning.",
+    "location": "Safi, Maroc",
+    "languages": "Arabe (natif), Français (courant), Anglais (professionnel)",
+    "download_cv": "Télécharger le CV"
+  },
+  "experience": {
+    "title": "Expérience professionnelle",
+    "items": [
+      {
+        "company": "OCP Maintenance Solutions",
+        "location": "Safi, Maroc",
+        "role": "Développeur Full-Stack (Stage PFE)",
+        "period": "Mars 2025 - Juillet 2025",
+        "description": "Développement d'une plateforme Laravel/Blade utilisée par plus de 4000 employés. Implémentation d'un module d'export PDF/CSV, correction de bugs majeurs (suppression de ~600 entrées redondantes), mise en place de CI/CD avec GitLab."
+      },
+      {
+        "company": "Safi Vert SARL",
+        "location": "Safi, Maroc",
+        "role": "Développeur Full-Stack (Stage)",
+        "period": "Juin 2024 - Septembre 2024",
+        "description": "Conception d'une plateforme de réservation de services. Rédaction de spécifications fonctionnelles et conception UML. Développement d'un module d'authentification (Node.js, Express.js, MongoDB, bcrypt, JWT)."
+      },
+      {
+        "company": "EMI (École Mohammadia d'Ingénieurs)",
+        "location": "Rabat, Maroc",
+        "role": "Stagiaire Recherche (Data & NLP)",
+        "period": "Juillet 2023 - Septembre 2023",
+        "description": "Nettoyage et structuration d'un corpus de données ANAPEC pour stockage MongoDB. Traitement du langage naturel avec Hugging Face (tokenisation, POS tagging, stemming pour l'arabe et le français)."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projets",
+    "items": [
+      {
+        "title": "EmotionSync",
+        "subtitle": "Optimiseur d'émotions publicitaires",
+        "description": "Plateforme d'analyse et d'optimisation de vidéos publicitaires. Analyse les vidéos uploadées pour mesurer l'attention et l'impact émotionnel. Décompose chaque vidéo scène par scène, détecte les objets, le texte (OCR), l'audio, la composition et l'éclairage, puis génère un rapport HTML détaillé avec des recommandations d'optimisation.",
+        "tags": ["FastAPI", "PyTorch", "YOLOv8", "OpenCV", "Chart.js", "Docker", "SQLite", "XGBoost"],
+        "hasVideo": true
+      },
+      {
+        "title": "AI Cardiovascular Risk Prediction",
+        "subtitle": "Prédiction de risques cardiovasculaires",
+        "description": "Système de prédiction des risques cardiovasculaires utilisant des modèles de machine learning avancés (Random Forest, XGBoost). Analyse de données patients pour identifier les facteurs de risque et générer des alertes précoces.",
+        "tags": ["Python", "Scikit-learn", "XGBoost", "Random Forest", "Pandas"],
+        "hasVideo": false,
+        "reportFile": "rapport-cv.pdf"
+      },
+      {
+        "title": "Tourist Chatbot",
+        "subtitle": "Assistant touristique intelligent",
+        "description": "Chatbot conversationnel pour le tourisme développé avec Rasa. Capable de comprendre les requêtes en arabe et français, de recommander des destinations et de fournir des informations pratiques aux voyageurs.",
+        "tags": ["Rasa", "Python", "NLP", "Hugging Face"],
+        "hasVideo": false
+      },
+      {
+        "title": "OCP Maintenance Platform",
+        "subtitle": "Plateforme de maintenance OCP",
+        "description": "Plateforme web Laravel/Blade déployée chez OCP Maintenance Solutions, utilisée quotidiennement par plus de 4000 employés pour la gestion des tickets de maintenance et le suivi des interventions.",
+        "tags": ["Laravel", "Blade", "PHP", "MySQL", "GitLab CI/CD", "JavaScript"],
+        "hasVideo": false
+      }
+    ]
+  },
+  "skills": {
+    "title": "Compétences",
+    "categories": {
+      "langages": "Langages",
+      "frontend": "Frontend",
+      "backend": "Backend & API",
+      "data_ai": "Data & IA",
+      "ml_dl": "Deep Learning & Vision",
+      "databases": "Bases de données",
+      "devops": "DevOps & Outils"
+    },
+    "items": {
+      "langages": [
+        { "name": "Python" },
+        { "name": "JavaScript / TypeScript" },
+        { "name": "Java" },
+        { "name": "PHP" }
+      ],
+      "frontend": [
+        { "name": "React.js / Next.js" },
+        { "name": "HTML / CSS / Tailwind" },
+        { "name": "Bootstrap" },
+        { "name": "Chart.js" }
+      ],
+      "backend": [
+        { "name": "Laravel" },
+        { "name": "Node.js / Express.js" },
+        { "name": "FastAPI / Uvicorn" },
+        { "name": "Spring Boot" },
+        { "name": "Nest.js" }
+      ],
+      "data_ai": [
+        { "name": "Scikit-learn / XGBoost" },
+        { "name": "Random Forest" },
+        { "name": "Rasa (NLP Chatbot)" },
+        { "name": "Hugging Face (NLP)" }
+      ],
+      "ml_dl": [
+        { "name": "PyTorch (ResNet, CLIP, BLIP)" },
+        { "name": "TensorFlow (YAMNet)" },
+        { "name": "YOLOv8 (Object Detection)" },
+        { "name": "OpenCV / EasyOCR" },
+        { "name": "Librosa (Audio)" }
+      ],
+      "databases": [
+        { "name": "MongoDB" },
+        { "name": "MySQL / PostgreSQL" },
+        { "name": "SQLite / SQLAlchemy" }
+      ],
+      "devops": [
+        { "name": "Git / GitLab CI/CD" },
+        { "name": "Docker / docker-compose" },
+        { "name": "JWT / OAuth 2.0" }
+      ]
+    }
+  },
+  "certifications": {
+    "title": "Certifications",
+    "subtitle": "Formations continues et certifications obtenues sur diverses plateformes",
+    "view": "Voir le certificat",
+    "verify": "Vérifier",
+    "items": [
+      {
+        "title": "Building Scalable Java Microservices with Spring Boot and Spring Cloud",
+        "platform": "Coursera (Google Cloud)",
+        "date": "Novembre 2024",
+        "file": "certif/Coursera 3OFA3ND5UMSZ.pdf",
+        "verifyUrl": "https://coursera.org/verify/3OFA3ND5UMSZ",
+        "platformLogo": "coursera"
+      },
+      {
+        "title": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
+        "platform": "Oracle",
+        "date": "Juin 2025",
+        "file": "certif/eCertificate.pdf",
+        "verifyUrl": "#",
+        "platformLogo": "oracle"
+      },
+      {
+        "title": "React Native",
+        "platform": "Coursera (Meta)",
+        "date": "Mai 2024",
+        "file": "certif/Coursera CKWY3WPU9QNN.pdf",
+        "verifyUrl": "https://coursera.org/verify/CKWY3WPU9QNN",
+        "platformLogo": "coursera"
+      },
+      {
+        "title": "Introduction to Containers w/ Docker, Kubernetes & OpenShift",
+        "platform": "Coursera (IBM)",
+        "date": "Mai 2024",
+        "file": "certif/Coursera ZDZCTK3QUZ4M.pdf",
+        "verifyUrl": "https://coursera.org/verify/ZDZCTK3QUZ4M",
+        "platformLogo": "coursera"
+      },
+      {
+        "title": "Virtual Networks in Azure",
+        "platform": "Coursera (Whizlabs)",
+        "date": "Mars 2024",
+        "file": "certif/Coursera V655VKD66EM8.pdf",
+        "verifyUrl": "https://coursera.org/verify/V655VKD66EM8",
+        "platformLogo": "coursera"
+      },
+      {
+        "title": "Capstone: Retrieving, Processing, and Visualizing Data with Python",
+        "platform": "Coursera (U. Michigan)",
+        "date": "Mai 2023",
+        "file": "certif/Coursera K36Q2SE598V4.pdf",
+        "verifyUrl": "https://coursera.org/verify/K36Q2SE598V4",
+        "platformLogo": "coursera"
+      },
+      {
+        "title": "Build a Full Stack App using React and Express",
+        "platform": "Coursera (Guided Project)",
+        "date": "Novembre 2023",
+        "file": "certif/Coursera PNZAR6MJJPSA.pdf",
+        "verifyUrl": "https://coursera.org/verify/PNZAR6MJJPSA",
+        "platformLogo": "coursera"
+      },
+      {
+        "title": "Skilljar Training - Certificate 1",
+        "platform": "Skilljar",
+        "date": "Avril 2026",
+        "file": "certif/certificate-8obor6ee7s3s-1775235662.pdf",
+        "verifyUrl": "https://verify.skilljar.com/c/8obor6ee7s3s",
+        "platformLogo": "skilljar"
+      },
+      {
+        "title": "Skilljar Training - Certificate 2",
+        "platform": "Skilljar",
+        "date": "Avril 2026",
+        "file": "certif/certificate-q9tivc5viqd9-1775238543 (1).pdf",
+        "verifyUrl": "https://verify.skilljar.com/c/q9tivc5viqd9",
+        "platformLogo": "skilljar"
+      },
+      {
+        "title": "Skilljar Training - Certificate 3",
+        "platform": "Skilljar",
+        "date": "2026",
+        "file": "certif/certificate-jovdq7fse6gt-1775236025.pdf",
+        "verifyUrl": "#",
+        "platformLogo": "skilljar"
+      }
+    ]
+  },
+  "video": {
+    "title": "Démo EmotionSync",
+    "description": "Vidéo de démonstration du projet EmotionSync — plateforme d'analyse et d'optimisation de vidéos publicitaires par IA."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "N'hésitez pas à me contacter pour toute opportunité ou collaboration",
+    "email": "elarbibennani@gmail.com",
+    "phone": "+212 707 771 795",
+    "location": "Safi, Maroc",
+    "copyright": "Tous droits réservés"
+  },
+  "language": {
+    "switch": "English"
+  }
+}
